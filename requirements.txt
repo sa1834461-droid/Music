@@ -1,0 +1,7 @@
+requests
+pycryptodome
+protobuf-decoder
+opuslib
+flask
+yt-dlp
+edge-tts

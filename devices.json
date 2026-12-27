@@ -1,0 +1,776 @@
+{
+  "8592417837": {
+    "unique_device_id": "Google|fd8408ca-a9cc-4ef7-afe3-428f223aeda1",
+    "client_ip": "103.145.210.142",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8592570807": {
+    "unique_device_id": "Google|52b90578-a3a4-45b9-9704-25963902be9d",
+    "client_ip": "103.145.210.142",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598173015": {
+    "unique_device_id": "Google|178867ec-e4e2-4d2a-9f02-07f7a90f498b",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598173048": {
+    "unique_device_id": "Google|0e7ea2b2-e2b2-469a-a46f-87543091da17",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598299363": {
+    "unique_device_id": "Google|a9063f03-b157-4519-ac1e-0b0d4a5bbe0e",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598299341": {
+    "unique_device_id": "Google|502f6ea1-9afa-4651-aadc-40cee67a966d",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598173155": {
+    "unique_device_id": "Google|e33121f9-2b0d-4137-935f-4e8fc47e88c9",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598299347": {
+    "unique_device_id": "Google|0478c4ff-fdcd-464b-8860-e80cccb712cb",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598299329": {
+    "unique_device_id": "Google|98b2b5ca-3fe6-413e-ba5c-b0cd6ed887b0",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598299376": {
+    "unique_device_id": "Google|66f1d34e-428f-4903-a963-f29b340f0c94",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598299322": {
+    "unique_device_id": "Google|f1bc9ee9-8536-49d7-84d9-286f7a57b466",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598302838": {
+    "unique_device_id": "Google|a96b89eb-a2b9-4160-876a-157b1e6b9547",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598173291": {
+    "unique_device_id": "Google|d13899ea-c934-4127-bf01-19b76fa79441",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598299382": {
+    "unique_device_id": "Google|329b7088-eafa-48d9-85f3-bad235a67a83",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598302858": {
+    "unique_device_id": "Google|3fa5f0e8-d392-482e-9dd8-fb279698d7bc",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598302817": {
+    "unique_device_id": "Google|3ca00c57-f96d-41b1-a970-ef99ee0113c2",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598302860": {
+    "unique_device_id": "Google|02b1c51f-8846-4356-811b-191c79834800",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598302840": {
+    "unique_device_id": "Google|7665d59c-8cf0-4d8a-acff-e6e4c4355a23",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305605": {
+    "unique_device_id": "Google|db789981-882d-40ef-bb9c-d62644b03478",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305699": {
+    "unique_device_id": "Google|3ef65bfb-d44b-47fa-90e2-669f561518c0",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598302791": {
+    "unique_device_id": "Google|0f83720a-0a8e-4674-ad53-d4d7665e04e7",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598302819": {
+    "unique_device_id": "Google|7b40fdb4-55d1-46fe-a3a4-53d25d79a06a",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305696": {
+    "unique_device_id": "Google|2ec947da-74da-46a6-a3d7-baa16686879e",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305717": {
+    "unique_device_id": "Google|9753656e-cd5e-4193-b0ad-03a8a65a20a7",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305728": {
+    "unique_device_id": "Google|94bdff33-967f-4c8d-b051-f9e09e0d4248",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305606": {
+    "unique_device_id": "Google|cabca2a6-e46e-41ad-ab08-48889cca749a",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305655": {
+    "unique_device_id": "Google|9a1ee994-0468-450a-a890-61f6665b0c5b",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305705": {
+    "unique_device_id": "Google|f6f5a318-c18a-4702-a57a-9485a1a562d0",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598305730": {
+    "unique_device_id": "Google|ae29fb18-6334-4fdd-8042-cd64b0b22b27",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310232": {
+    "unique_device_id": "Google|c18f566a-4e3d-4fbc-a0a1-b7881ba8563d",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310167": {
+    "unique_device_id": "Google|1ac13a2d-4acc-4432-b751-15ba289f889a",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310173": {
+    "unique_device_id": "Google|78ab973a-0e46-4c86-adb6-462993dfcbad",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310244": {
+    "unique_device_id": "Google|b2a62ece-a93e-4516-89a6-c3f2d33ae11d",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310243": {
+    "unique_device_id": "Google|fb985d70-c2f6-45c1-bbec-eb5c9de262b8",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310224": {
+    "unique_device_id": "Google|1946a2e1-834d-4c13-8f5e-bf0e44740d4e",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310214": {
+    "unique_device_id": "Google|5daead2e-502f-40bd-891e-2a895fc32aff",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310238": {
+    "unique_device_id": "Google|8c0f313e-a6e5-40f5-aee9-c056f7cff851",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310195": {
+    "unique_device_id": "Google|559c2118-a2a1-4b6e-aee2-c1fc1489dbc7",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8598310222": {
+    "unique_device_id": "Google|ece114de-77d4-4c1d-aeff-3ad259b502ae",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599348310": {
+    "unique_device_id": "Google|e2efdec3-e1fc-4010-a4c5-364de53572ef",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377182": {
+    "unique_device_id": "Google|6993744f-3f55-4326-a8fd-e28cfc77326e",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599348307": {
+    "unique_device_id": "Google|9fcfde19-ed09-4705-967b-5c501bcc9ea5",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599348308": {
+    "unique_device_id": "Google|e5c73400-4339-4bf5-bc46-e89ca9391d90",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599348316": {
+    "unique_device_id": "Google|08d542e3-fda7-4e09-8dfc-8ecaea5e5eb2",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377170": {
+    "unique_device_id": "Google|c0f8315b-6b5a-45a8-a055-8caafdfe14a5",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377166": {
+    "unique_device_id": "Google|eeb3748b-f224-4ad0-b46c-3ccebf3551ce",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377169": {
+    "unique_device_id": "Google|e7660293-1520-47eb-bda4-f32e3a5ecd0f",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377165": {
+    "unique_device_id": "Google|9651cc16-efad-4082-9ef6-c2db96531107",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377184": {
+    "unique_device_id": "Google|080db65c-2c29-437e-a44d-f97c55328801",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377168": {
+    "unique_device_id": "Google|bd497ac6-5332-47d7-95d1-f5b2b2f49268",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377197": {
+    "unique_device_id": "Google|623952b4-a96f-4316-86a5-cec4c4535566",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599377185": {
+    "unique_device_id": "Google|b247b8b0-6035-4e9d-97c6-e556cf857c6b",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599381373": {
+    "unique_device_id": "Google|83dfcc86-f704-4286-acd5-cc7e2bc43b91",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599381369": {
+    "unique_device_id": "Google|20c6981b-5375-4e24-ade0-ffb6070b5b4f",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599381371": {
+    "unique_device_id": "Google|9e4d529f-d932-4ca7-ab21-2fbc55d360a9",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599383033": {
+    "unique_device_id": "Google|729d6582-7438-441a-85cb-c5b73040223a",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599381364": {
+    "unique_device_id": "Google|64532a47-64a0-4850-9295-8eb8e7fb2815",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599381363": {
+    "unique_device_id": "Google|59749476-5740-4110-9331-e709c29a8ea8",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599383028": {
+    "unique_device_id": "Google|9d8b8a6d-ad66-4b83-b044-a54d8ae2e982",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385380": {
+    "unique_device_id": "Google|4fc1cde8-5e94-4681-bc91-afbec7afff41",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385406": {
+    "unique_device_id": "Google|d86a9be9-febd-4393-ba2d-f71e229cf04c",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385404": {
+    "unique_device_id": "Google|6ea18ae3-628b-4c3d-9b66-4360ca8e88b4",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385402": {
+    "unique_device_id": "Google|f35877ac-1e75-4382-954b-f0d2a2c75c46",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385403": {
+    "unique_device_id": "Google|d1dbb4d4-7446-4065-9212-1a86f383cafa",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385394": {
+    "unique_device_id": "Google|d8d0b5d8-d71b-4a25-8e4d-c0ea82f4ffd7",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385410": {
+    "unique_device_id": "Google|8b846173-ddc7-491e-b14b-64a2338d70eb",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385393": {
+    "unique_device_id": "Google|45cd69a7-d533-48c7-9a64-912bb5be97f5",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385398": {
+    "unique_device_id": "Google|17778b0c-8d91-4ca5-b661-559df10a26ac",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599468714": {
+    "unique_device_id": "Google|dd59fb47-52f8-497b-b751-a80d22c69212",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599468717": {
+    "unique_device_id": "Google|10b4d6d5-0e0b-407b-95fc-4ab4d36dae7b",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599468711": {
+    "unique_device_id": "Google|7c2f43ed-88cb-47a1-a2cd-2a21d0b0640b",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599385399": {
+    "unique_device_id": "Google|b4e0f81f-8286-4768-b0f3-02e75151c15c",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599468718": {
+    "unique_device_id": "Google|3c5f8d75-710e-4e1e-bc2a-430cf01bb7af",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599468716": {
+    "unique_device_id": "Google|38637655-5dd9-439a-814e-71b01c896108",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599468715": {
+    "unique_device_id": "Google|de1c37d9-5966-43ad-9303-7d63de877430",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599468710": {
+    "unique_device_id": "Google|3ae88724-5bee-481d-945f-4ae94027b90a",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472566": {
+    "unique_device_id": "Google|ae46da62-2987-4f99-8d7f-5da42eb1edcf",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472570": {
+    "unique_device_id": "Google|fe6492be-ec89-467a-8e28-c281f8f71d69",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472548": {
+    "unique_device_id": "Google|8fa04d78-09eb-4406-ba1f-6a1fdf1cf17d",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472549": {
+    "unique_device_id": "Google|a714c3bd-5756-4441-9b95-8f655da09e51",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472547": {
+    "unique_device_id": "Google|a525a726-b3fd-4a86-9f21-7e7319305ba7",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472559": {
+    "unique_device_id": "Google|6cfaab36-575c-4d11-827c-989b1d3f21b6",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472524": {
+    "unique_device_id": "Google|35d6b6b3-87a8-4b47-9f9f-3c15a5e7ab5e",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472561": {
+    "unique_device_id": "Google|b0095cdf-7fba-4dc5-b75a-bbde4da1e961",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472568": {
+    "unique_device_id": "Google|f0979b95-ddbc-4fee-a2c6-3f1673255bc7",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599472565": {
+    "unique_device_id": "Google|881b3aa0-def1-4684-a81d-3ddc01bd7d03",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599475118": {
+    "unique_device_id": "Google|e6d5084c-83fb-4a5c-bfaa-02360e0ec67e",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599475129": {
+    "unique_device_id": "Google|3c5cafa1-f15c-475f-b461-c438fe5e7292",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599475157": {
+    "unique_device_id": "Google|401ae854-a4ba-438d-b33a-8426cad557f1",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599475159": {
+    "unique_device_id": "Google|55689c9f-934f-4a40-ae56-3aa5141087b6",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599475137": {
+    "unique_device_id": "Google|1278d41d-9afe-40d0-a5fa-4b3f3fba5ba2",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599475115": {
+    "unique_device_id": "Google|53949f9a-a574-47f8-8f67-2a39fdbf0e2e",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599475128": {
+    "unique_device_id": "Google|8dc252a9-fd08-44a7-9d40-f3f91d8df20f",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599475120": {
+    "unique_device_id": "Google|2adb6c31-519c-4e61-a23d-2bd0caf946a4",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599477691": {
+    "unique_device_id": "Google|57e37a73-2cbd-4451-8ef3-62f607b35f31",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599477755": {
+    "unique_device_id": "Google|706fb352-33d7-4e90-bfc7-ddf7ede215a4",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599477733": {
+    "unique_device_id": "Google|3c07d001-3f64-4e02-bce5-424dd93d5d4a",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599477754": {
+    "unique_device_id": "Google|79004c86-4a55-4d9e-ab4d-42591f01424e",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599481872": {
+    "unique_device_id": "Google|09543f8f-c87d-4e64-ad55-140938f167bf",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599481938": {
+    "unique_device_id": "Google|c7301675-5a1e-4d72-83b4-685d369a8d0c",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599481937": {
+    "unique_device_id": "Google|d7cc273c-ac41-4a2d-a997-ac56fb547333",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599481936": {
+    "unique_device_id": "Google|79f1e422-ea8d-4efe-82c1-eb306af4df98",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599494487": {
+    "unique_device_id": "Google|7f2d934d-750c-4b9d-9fdd-93d694cecf15",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599494408": {
+    "unique_device_id": "Google|18996835-0767-4a32-a861-46778fb2828d",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599494460": {
+    "unique_device_id": "Google|03ac40ea-997c-46a8-a0d3-2dac5daac86c",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599494376": {
+    "unique_device_id": "Google|c9755c19-c976-4318-8c9b-88f6d8e476f8",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599498394": {
+    "unique_device_id": "Google|aa6b9c2a-3ae5-446f-8929-54ab6ebffb5c",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599498416": {
+    "unique_device_id": "Google|696495c0-86d4-4634-bf4b-b491433b8415",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599494319": {
+    "unique_device_id": "Google|7a404d18-2080-4e1c-a6ba-e45d73ab60b3",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599498324": {
+    "unique_device_id": "Google|1ab82f51-b79d-4ed6-97ff-94e66a07b9b2",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599502456": {
+    "unique_device_id": "Google|02c956d8-9ccf-4046-beb1-2ec6fc550690",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599502405": {
+    "unique_device_id": "Google|005c3b93-4479-4a76-bc3f-c5c67757a9bc",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599498384": {
+    "unique_device_id": "Google|56e19ad2-e32f-41de-b9ca-d9a7886f7406",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599498409": {
+    "unique_device_id": "Google|b589abe5-cb55-4787-8901-1305c8f7a0a3",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599502399": {
+    "unique_device_id": "Google|64cf7c1c-b8e4-4e52-8c0e-942e000c4322",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599502457": {
+    "unique_device_id": "Google|afb0d671-cc07-4f36-8a37-386abe82b542",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599502481": {
+    "unique_device_id": "Google|0e010f11-f117-4bd1-b1d1-aeec4c9214f1",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599502487": {
+    "unique_device_id": "Google|eb579bc2-0414-4254-8120-c7e04abf9aa2",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599502453": {
+    "unique_device_id": "Google|f5f69329-a79c-4afa-8fbd-ea68baaf30bc",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599506459": {
+    "unique_device_id": "Google|eb64f945-18d0-4939-a9cf-3e22e745325c",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599506458": {
+    "unique_device_id": "Google|a02468ac-2ac4-4844-82e4-a32dff5c4a46",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599510400": {
+    "unique_device_id": "Google|4c3c73c8-b2a4-4a39-bb0c-ece29539997a",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599506532": {
+    "unique_device_id": "Google|572f5359-362b-4fe9-b1e5-2463560c53a0",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599510440": {
+    "unique_device_id": "Google|e0cbbc37-b82d-4532-909c-53bffe6869ad",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599510458": {
+    "unique_device_id": "Google|2fe00909-4b22-4795-97d5-86611d096b60",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599510386": {
+    "unique_device_id": "Google|3bba3c61-89c7-4e27-ac84-3180bbf62ea9",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599510452": {
+    "unique_device_id": "Google|705ea08d-5601-47a2-8216-844342398e30",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599510500": {
+    "unique_device_id": "Google|549e06a3-0c97-4672-84a1-3c79b7aa0fa4",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8599510499": {
+    "unique_device_id": "Google|3015d5c5-f579-45cd-875c-3d00e563ea31",
+    "client_ip": "103.161.69.132",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  }
+}
