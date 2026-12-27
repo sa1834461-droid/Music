@@ -1,10 +1,14 @@
+
 {
   "$schema": "https://schema.railpack.com",
-  "deploy": {
-    "aptPackages": [
-      "...",
+  "packages": {
+    "apt": [
       "libopus0",
-      "libopus-dev"
+      "libopus-dev",
+      "ffmpeg"
+    ],
+    "mise": [
+      "deno"
     ]
   }
 }
